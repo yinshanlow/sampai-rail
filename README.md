@@ -244,12 +244,12 @@ flowchart TD
   S["Seeker: station, destination area, party size, room preference"] --> C["Candidates on the same line: other seekers and forming rooms"]
   W["Waiting 15+ min"] -.->|"widens search"| F1
   C --> F1{"Station within 1 stop? (2 stops after 15 min waiting)"}
-  F1 -- no --> X["Filtered out (hard fail)"]
-  F1 -- yes --> F2{"Party fits the seats left? (car of 4, a party is never split)"}
-  F2 -- no --> X
-  F2 -- yes --> F3{"Room rules met? (women-only and employer rooms)"}
-  F3 -- no --> X
-  F3 -- yes --> R["Soft ranking, weighted sum capped at 1"]
+  F1 -->|no| X["Filtered out (hard fail)"]
+  F1 -->|yes| F2{"Party fits the seats left? (car of 4, a party is never split)"}
+  F2 -->|no| X
+  F2 -->|yes| F3{"Room rules met? (women-only and employer rooms)"}
+  F3 -->|no| X
+  F3 -->|yes| R["Soft ranking, weighted sum capped at 1"]
   R --> R1["Destination overlap (primary, 0.45)"]
   R --> R2["Shared group (verified 0.30, open 0.22)"]
   R --> R3["Trust: completion rate, rating, verified phone"]
@@ -259,8 +259,8 @@ flowchart TD
   R3 --> L
   R4 --> L
   L --> D{"Both sides accept?"}
-  D -- yes --> Room["Room forms, riders split a Grab"]
-  D -- no --> Next["Next card"]
+  D -->|yes| Room["Room forms, riders split a Grab"]
+  D -->|no| Next["Next card"]
 ```
 
 - **Women-only rooms** need a woman with a verified phone and at least 1 completed carpool.

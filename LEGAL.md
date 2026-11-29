@@ -16,12 +16,12 @@ Sampai's carpool feature is designed to stay **outside** that definition, and th
 2. **Sampai never handles money.** No payments, no fare collection, no escrow, no split-payment
    processing. The fare split shown is arithmetic (RM18 ÷ 4), labelled DERIVED; users settle
    between themselves or inside the e-hailing app.
-3. **Sampai takes no fee** — from riders, drivers, or platforms.
+3. **Sampai takes no fee**: from riders, drivers, or platforms.
 4. **Sampai has no driver side.** No driver accounts, no vehicle records, no driver matching.
    Nobody in this system provides transport; four stranded commuters jointly become an ordinary
    e-hailing customer.
 
-What remains is a **social matching and chat layer** — closer to a group chat with a matchmaking
+What remains is a **social matching and chat layer**, closer to a group chat with a matchmaking
 step than to an intermediary. The same logic is why a WhatsApp group of colleagues splitting a
 Grab does not need a licence.
 
@@ -30,7 +30,7 @@ payment, a fee, or a driver-side concept must be rejected, or this analysis redo
 first. Code review should treat a `payment`/`booking`/`driver` identifier in the carpool module
 as a defect.
 
-Context: Grab launched **Group Ride** (8 May 2026, nationwide) — AI trip sequencing and fare
+Context: Grab launched **Group Ride** (8 May 2026, nationwide): AI trip sequencing and fare
 splitting for people who already know each other, inside the licensed platform. Sampai's
 distinct contribution is **matching strangers during a disruption**, before any booking exists.
 
@@ -43,6 +43,6 @@ and APAD guidance beforehand.
 ## Data licences
 
 - GTFS Static (Prasarana) and `ridership_headline` / `ridership_od_rapidrail_daily`
-  (data.gov.my): **CC BY 4.0** — attributed in-app on the Why screen.
+  (data.gov.my): **CC BY 4.0**, attributed in-app on the Why screen.
 - Third-party figures (MKBF, ministerial statements, Cilisos count, survey results) are quoted
   with citation for research/commentary.
